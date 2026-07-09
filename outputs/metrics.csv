@@ -1,0 +1,4 @@
+Algorithm,Silhouette Score,Rand Index,Adjusted Rand Index
+K-means,0.459948,0.832215,0.620135
+K-medoids (PAM),0.450791,0.856823,0.676454
+Agglomerative (Ward),0.446689,0.825235,0.615323
